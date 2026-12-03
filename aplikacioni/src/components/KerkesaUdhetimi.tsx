@@ -78,7 +78,19 @@ export function KerkesaUdhetimi({ id, initialState }: { id: string; initialState
       });
       const result = await response.json();
       if (!response.ok) {
-        setMessage(result.error === "no_seats" ? "Nuk ka vende të lira." : "Veprimi nuk u ruajt. Provo sërish.");
+        const errors: Record<number, string> = {
+          400: "Kërkesa e pavlefshme. Rifresko faqen.",
+          401: "Sesioni skadoi. Hyr përsëri.",
+          403: "Vetëm shoferi pronar mund ta pranojë këtë kërkesë.",
+          404: "Kërkesa nuk u gjet.",
+          409: "Nuk ka më vende të lira ose kërkesa ka ndryshuar.",
+        };
+        setMessage(errors[response.status] ?? "Veprimi nuk u ruajt. Provo sërish.");
+        if (response.status === 409) {
+          // Rilexo menjëherë statusin dhe vendet reale pas konfliktit.
+          mutationActive.current = false;
+          void readState();
+        }
         return;
       }
       if (body.action === "accept") {

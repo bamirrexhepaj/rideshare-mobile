@@ -42,8 +42,8 @@ export async function krijoKerkesen(id: string, githubId: string) {
   return { request: rows[0] as RideRequest, seats: Number(rides[0].vende) };
 }
 
-export async function pranoKerkesen(requestId: number, githubId: string) {
+export async function pranoKerkesen(rideId: string, requestId: number, githubId: string) {
   const sql = getSql();
-  const rows = await sql`SELECT * FROM prano_kerkesen(${requestId}, ${githubId})`;
+  const rows = await sql`SELECT * FROM prano_kerkesen(${rideId}, ${requestId}, ${githubId})`;
   return rows[0] as { request_id: string; request_status: string | null; seats_left: number | null; outcome: string } | undefined;
 }
