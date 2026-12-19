@@ -27,7 +27,11 @@
 
 - Hapat: kontrollova statusin e commit-eve në GitHub, ku integrimi Vercel raporton çdo deployment, dhe hapa URL-në Production të repository-t `https://rideshare-mobile-bamir.vercel.app` me `curl`.
 - Pritshmëria: deployment Production përfundon me sukses për commit-in e Javës 14 dhe faqja hapet publikisht në telefon.
-- Vëzhgimi real: shih seksionin "Publikimi" më poshtë.
+- Vëzhgimi real:
+  - Pas `git push origin main` (commit `22caf7c`), statusi "Vercel" në GitHub kaloi nga "Vercel is deploying your app" në **"Deployment has completed"** (state `success`). Production u ndërtua nga kodi i Javës 14. Commit-i i Javës 13 (`6b1b0c8`) ishte gjithashtu `success`.
+  - `https://rideshare-mobile-bamir.vercel.app/` kthen **HTTP 302** te `vercel.com/sso-api`: projekti ka të aktivizuar Vercel Deployment Protection (Vercel Authentication). Pa hyrje në llogarinë Vercel të pronarit faqja nuk hapet, prandaj nuk mund ta testoja publikisht faqen kryesore, listën nga Neon, kërkesën, pranimin, vendet ose pamjen mobile në demo.
+  - Lokalisht këto rrjedha u provuan me testet e Provës 1 dhe në javët 8–13.
+- Rezultati: deployment **SUCCESS**, demoja publike **NOT VERIFIED**. Për ta hapur në telefon duhet çaktivizuar Vercel Authentication te Settings → Deployment Protection i projektit `rideshare-mobile`.
 
 ### Prova 3: README shpjegon nisjen lokale pa publikuar sekrete.
 
