@@ -1,0 +1,362 @@
+{
+  "para/home-1.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:43:53.467Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1242.5,
+    "performance": 95,
+    "accessibility": 100,
+    "lcp_ms": 788,
+    "cls": 0,
+    "tbt_ms": 255,
+    "targetSize": 1,
+    "totalBytes": 149729
+  },
+  "para/home-2.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:44:54.694Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1207,
+    "performance": 99,
+    "accessibility": 100,
+    "lcp_ms": 767,
+    "cls": 0,
+    "tbt_ms": 124,
+    "targetSize": 1,
+    "totalBytes": 149730
+  },
+  "para/home-3.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:45:55.460Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1278.5,
+    "performance": 97,
+    "accessibility": 100,
+    "lcp_ms": 768,
+    "cls": 0,
+    "tbt_ms": 186,
+    "targetSize": 1,
+    "totalBytes": 149729
+  },
+  "para/java-08-test-1.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:43:14.122Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1193,
+    "performance": 95,
+    "accessibility": 100,
+    "lcp_ms": 774,
+    "cls": 0,
+    "tbt_ms": 271,
+    "targetSize": 1,
+    "totalBytes": 150215
+  },
+  "para/java-08-test-2.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:43:27.134Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1316.5,
+    "performance": 96,
+    "accessibility": 100,
+    "lcp_ms": 775,
+    "cls": 0,
+    "tbt_ms": 223,
+    "targetSize": 1,
+    "totalBytes": 150215
+  },
+  "para/java-08-test-3.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:43:40.236Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1269.5,
+    "performance": 96,
+    "accessibility": 100,
+    "lcp_ms": 772,
+    "cls": 0,
+    "tbt_ms": 240,
+    "targetSize": 1,
+    "totalBytes": 150215
+  },
+  "pas/home-1.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:48:35.430Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1082.5,
+    "performance": 94,
+    "accessibility": 100,
+    "lcp_ms": 768,
+    "cls": 0,
+    "tbt_ms": 274,
+    "targetSize": 1,
+    "totalBytes": 149750
+  },
+  "pas/home-2.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:49:37.640Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1014.5,
+    "performance": 89,
+    "accessibility": 100,
+    "lcp_ms": 770,
+    "cls": 0,
+    "tbt_ms": 440,
+    "targetSize": 1,
+    "totalBytes": 149750
+  },
+  "pas/home-3.json": {
+    "url": "http://localhost:3100/",
+    "fetchTime": "2026-12-19T18:50:40.052Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 948.5,
+    "performance": 90,
+    "accessibility": 100,
+    "lcp_ms": 771,
+    "cls": 0,
+    "tbt_ms": 430,
+    "targetSize": 1,
+    "totalBytes": 149751
+  },
+  "pas/java-08-test-1.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:47:54.709Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1294,
+    "performance": 99,
+    "accessibility": 100,
+    "lcp_ms": 773,
+    "cls": 0,
+    "tbt_ms": 122,
+    "targetSize": 1,
+    "totalBytes": 150236
+  },
+  "pas/java-08-test-2.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:48:07.751Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 1109.5,
+    "performance": 95,
+    "accessibility": 100,
+    "lcp_ms": 770,
+    "cls": 0,
+    "tbt_ms": 266,
+    "targetSize": 1,
+    "totalBytes": 150236
+  },
+  "pas/java-08-test-3.json": {
+    "url": "http://localhost:3100/java-08-test",
+    "fetchTime": "2026-12-19T18:48:21.303Z",
+    "lighthouse": "13.9.1",
+    "formFactor": "mobile",
+    "screen": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "benchmarkIndex": 935.5,
+    "performance": 97,
+    "accessibility": 100,
+    "lcp_ms": 771,
+    "cls": 0,
+    "tbt_ms": 184,
+    "targetSize": 1,
+    "totalBytes": 150236
+  }
+}

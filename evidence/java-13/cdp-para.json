@@ -1,0 +1,350 @@
+{
+  "base": "http://localhost:3100",
+  "viewports": {
+    "/ @320": {
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "Provo përsëri",
+          "w": 121,
+          "h": 44,
+          "font": "16px",
+          "right": 137
+        }
+      ]
+    },
+    "/ @375": {
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "Provo përsëri",
+          "w": 121,
+          "h": 44,
+          "font": "16px",
+          "right": 137
+        }
+      ]
+    },
+    "/ @390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "Provo përsëri",
+          "w": 121,
+          "h": 44,
+          "font": "16px",
+          "right": 137
+        }
+      ]
+    },
+    "/udhetimi/2 @320": {
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    },
+    "/udhetimi/2 @375": {
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    },
+    "/udhetimi/2 @390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    },
+    "/java-08-test @320": {
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "button",
+          "text": "Përdor vendndodhjen time",
+          "w": 217,
+          "h": 44,
+          "font": "16px",
+          "right": 252
+        },
+        {
+          "tag": "input",
+          "text": "p.sh. Biblioteka",
+          "w": 250,
+          "h": 48,
+          "font": "16px",
+          "right": 285
+        },
+        {
+          "tag": "button",
+          "text": "Konfirmo në telefon",
+          "w": 169,
+          "h": 44,
+          "font": "16px",
+          "right": 204
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    },
+    "/java-08-test @375": {
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "button",
+          "text": "Përdor vendndodhjen time",
+          "w": 217,
+          "h": 44,
+          "font": "16px",
+          "right": 252
+        },
+        {
+          "tag": "input",
+          "text": "p.sh. Biblioteka",
+          "w": 305,
+          "h": 48,
+          "font": "16px",
+          "right": 340
+        },
+        {
+          "tag": "button",
+          "text": "Konfirmo në telefon",
+          "w": 169,
+          "h": 44,
+          "font": "16px",
+          "right": 204
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    },
+    "/java-08-test @390": {
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "overflow": false,
+      "bodyFont": "16px",
+      "controls": [
+        {
+          "tag": "a",
+          "text": "Lista për lexim pa internet",
+          "w": 183,
+          "h": 21,
+          "font": "16px",
+          "right": 207
+        },
+        {
+          "tag": "button",
+          "text": "Përdor vendndodhjen time",
+          "w": 217,
+          "h": 44,
+          "font": "16px",
+          "right": 252
+        },
+        {
+          "tag": "input",
+          "text": "p.sh. Biblioteka",
+          "w": 320,
+          "h": 48,
+          "font": "16px",
+          "right": 355
+        },
+        {
+          "tag": "button",
+          "text": "Konfirmo në telefon",
+          "w": 169,
+          "h": 44,
+          "font": "16px",
+          "right": 204
+        },
+        {
+          "tag": "a",
+          "text": "← Kthehu te lista",
+          "w": 119,
+          "h": 21,
+          "font": "16px",
+          "right": 135
+        }
+      ]
+    }
+  },
+  "keyboard": {
+    "tab": [
+      {
+        "tag": "a",
+        "text": "Lista për lexim pa internet",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "button",
+        "text": "Përdor vendndodhjen time",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "input",
+        "text": "p.sh. Biblioteka",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "button",
+        "text": "Konfirmo në telefon",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "a",
+        "text": "← Kthehu te lista",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "body",
+        "text": "Lista për lexim pa internet\nKopja mund t",
+        "outline": "none 3px rgb(237, 242, 252)",
+        "focusVisible": false
+      }
+    ],
+    "shiftTab": [
+      {
+        "tag": "a",
+        "text": "← Kthehu te lista",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      },
+      {
+        "tag": "button",
+        "text": "Konfirmo në telefon",
+        "outline": "solid 3px rgb(137, 221, 255)",
+        "focusVisible": true
+      }
+    ],
+    "enterEmptySubmit": "Shkruaj një vendtakim para konfirmimit.",
+    "spaceSubmit": "Vendtakimi i konfirmuar\n\nBiblioteka (fiktive)",
+    "enterBackLink": "/"
+  }
+}

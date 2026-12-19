@@ -34,6 +34,13 @@ a {
   color: var(--focus);
 }
 
+/* Java 13: text links get a 44px touch target like .action buttons */
+a:not(.action) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
 main {
   width: 100%;
   max-width: 720px;
